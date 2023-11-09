@@ -49,7 +49,7 @@ La maintenance n'est pas nécessaire car la cliente le fera elle même.
 
 ### 7.1 Modèle de développement
 
-ce projet sera mené avec une approche selon la méthode agile. Chaque semaine une réunion sera prévue pour que le client et moi-même puisse discuter de l'avancement du projet.
+Ce projet sera mené avec une approche selon la méthode agile. Chaque semaine une réunion sera prévue pour que le client et moi-même puisse discuter de l'avancement du projet.
 
 ### 7.2 MVP
 
@@ -57,11 +57,11 @@ La première Itération de cette outils sera composé d'un interface en ligne de
 
 ### 7.3 Plan du projet 
 
-la durer total du projet sera de 8 semaine ce qui veut dire que le programme sera clôturé en décembre.
+La durer total du projet sera de 8 semaine ce qui veut dire que le programme sera clôturé en décembre.
 
-les 8 semaine seront divisés en 3 partie:
--étape 1: Analyse et conception du projet selon la demande se la client Madame Durant (3 semaine).
--étape 2: développement approfondit du projet (3 semaine).
--étape 3: Teste finaux pour un déploiement de l'outils (2 semaine). 
+Les 8 semaine seront divisés en 3 partie:
+- Étape 1: Analyse et conception du projet selon la demande se la client Madame Durant (3 semaine).
+- Étape 2: développement approfondit du projet (3 semaine).
+- Étape 3: Teste finaux pour un déploiement de l'outils (2 semaine). 
 
 
