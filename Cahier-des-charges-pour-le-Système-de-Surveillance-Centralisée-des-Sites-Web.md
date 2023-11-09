@@ -6,7 +6,7 @@
 Madame Géraldine Durant qui est développeuse web full stack et exerce en freelance depuis plus de 10 ans.
 Elle développe sur demande dans diverses technologies. Elle propose également la mise en production sur différents types d'hébergement et assure la maintenance lorsque le client le demande cependant ca lui prend  beaucoup trop de temps et n'a donc plus la possibilité d'accueillir de nouveau client. 
 
-C'est donc pour cela qu'elle souhaite un programme qui vise a être un système de surveillance centralisée des sites web, comprenant un tableau de bord , un système de ligne de commande et des fonctionnalités de notification. Le système doit être conçu pour surveiller l'état, les performances et la disponibilité de plusieurs sites web distincts. De projet est de permet à l'utilisateur de surveiller en temps réel l'état de plusieurs sites web, de détecter les problèmes potentiels, de fournir des indicateurs de performance, et de réagir rapidement en cas de dysfonctionnement.
+C'est donc pour cela qu'elle souhaite un programme qui vise a être un système de surveillance centralisée des sites web, comprenant un tableau de bord , un système de ligne de commande et des fonctionnalités de notification. Le système doit être conçu pour surveiller l'état, les performances et la disponibilité de plusieurs sites web distincts en temps réel. il détecte les problèmes potentiels, fournira des indicateurs de performance et réagira rapidement en cas de dysfonctionnement.
 
 ## 2. Objectifs 
 
