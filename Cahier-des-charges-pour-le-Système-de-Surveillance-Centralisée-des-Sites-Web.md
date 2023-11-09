@@ -64,4 +64,8 @@ Les 8 semaine seront divisés en 3 partie:
 - Étape 2: développement approfondit du projet (3 semaine).
 - Étape 3: Teste finaux pour un déploiement de l'outils (2 semaine). 
 
+## 8 Réalisateur
+
+Hugo Neut 
+
 
